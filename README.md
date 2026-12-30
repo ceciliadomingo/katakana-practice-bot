@@ -1,2 +1,2 @@
-This project was completed in 2020 as a classroom project for the HAP/LAP master's programme at the University of the Basque Country.
+This project was completed in 2020 as a classroom project for the HAP/LAP master's programme at the University of the Basque Country. It was completed for a course that applied basic Python language processing skills to a chosen domain; I focused on educational tasks.<br>
 This chatbot helps users practice Japanese katakana script reading while learning how city names are transcribed. Different difficulty levels can be chosen. The code to generate the question data is also included, together with the Wikimedia query.
